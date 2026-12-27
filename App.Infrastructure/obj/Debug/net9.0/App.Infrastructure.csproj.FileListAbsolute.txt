@@ -1,0 +1,15 @@
+E:\Projectt\App.Infrastructure\bin\Debug\net9.0\App.Infrastructure.deps.json
+E:\Projectt\App.Infrastructure\bin\Debug\net9.0\App.Infrastructure.dll
+E:\Projectt\App.Infrastructure\bin\Debug\net9.0\App.Infrastructure.pdb
+E:\Projectt\App.Infrastructure\bin\Debug\net9.0\App.Core.dll
+E:\Projectt\App.Infrastructure\bin\Debug\net9.0\App.Core.pdb
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.csproj.AssemblyReference.cache
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.AssemblyInfoInputs.cache
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.AssemblyInfo.cs
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infr.D9A1D18F.Up2Date
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.dll
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\refint\App.Infrastructure.dll
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\App.Infrastructure.pdb
+E:\Projectt\App.Infrastructure\obj\Debug\net9.0\ref\App.Infrastructure.dll

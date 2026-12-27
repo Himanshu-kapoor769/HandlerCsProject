@@ -1,0 +1,15 @@
+E:\Projectt\App.Application\bin\Debug\net9.0\App.Application.deps.json
+E:\Projectt\App.Application\bin\Debug\net9.0\App.Application.dll
+E:\Projectt\App.Application\bin\Debug\net9.0\App.Application.pdb
+E:\Projectt\App.Application\bin\Debug\net9.0\App.Core.dll
+E:\Projectt\App.Application\bin\Debug\net9.0\App.Core.pdb
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.csproj.AssemblyReference.cache
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.AssemblyInfoInputs.cache
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.AssemblyInfo.cs
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.csproj.CoreCompileInputs.cache
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Appl.090A7001.Up2Date
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.dll
+E:\Projectt\App.Application\obj\Debug\net9.0\refint\App.Application.dll
+E:\Projectt\App.Application\obj\Debug\net9.0\App.Application.pdb
+E:\Projectt\App.Application\obj\Debug\net9.0\ref\App.Application.dll

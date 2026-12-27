@@ -1,0 +1,11 @@
+E:\Projectt\App.Core\bin\Debug\net9.0\App.Core.deps.json
+E:\Projectt\App.Core\bin\Debug\net9.0\App.Core.dll
+E:\Projectt\App.Core\bin\Debug\net9.0\App.Core.pdb
+E:\Projectt\App.Core\obj\Debug\net9.0\App.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projectt\App.Core\obj\Debug\net9.0\App.Core.AssemblyInfoInputs.cache
+E:\Projectt\App.Core\obj\Debug\net9.0\App.Core.AssemblyInfo.cs
+E:\Projectt\App.Core\obj\Debug\net9.0\App.Core.csproj.CoreCompileInputs.cache
+E:\Projectt\App.Core\obj\Debug\net9.0\App.Core.dll
+E:\Projectt\App.Core\obj\Debug\net9.0\refint\App.Core.dll
+E:\Projectt\App.Core\obj\Debug\net9.0\App.Core.pdb
+E:\Projectt\App.Core\obj\Debug\net9.0\ref\App.Core.dll
